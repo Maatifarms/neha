@@ -1,0 +1,49 @@
+name: project_neha
+description: "A mobile application to help patient caretakers manage medicines and patient data."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Utilities
+  intl: ^0.19.0
+  shared_preferences: ^2.2.3
+  timezone: ^0.9.4
+  flutter_timezone: ^5.0.0
+  permission_handler: ^11.3.1
+  android_intent_plus: ^5.0.0
+  cloud_functions: ^5.0.0
+  http: ^1.1.0
+  firebase_storage: ^12.0.0
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.12.0
+  path_provider: ^2.1.3
+
+  # Notifications & TTS
+  flutter_local_notifications: ^17.1.2
+  flutter_tts: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/lang/
